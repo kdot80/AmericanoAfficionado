@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Residency Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Residency Portfolio</h1>
+  </header>
+  <main>
+    <section class="blurb">
+      <h2>About Me</h2>
+      <p id="blurb-text">
+        Welcome to my residency portfolio! Here you'll find reflections, case entries, and thoughts as I pursue a career in medicine.
+      </p>
+    </section>
+    <section class="entries">
+      <h2>My Entries & Blogs</h2>
+      <div class="entry-grid" id="entry-grid">
+        <!-- Entries and New Entry Card loaded here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal for new entry -->
+  <div id="newEntryModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Add New Entry</h2>
+      <form id="newEntryForm">
+        <label for="entryTitle">Title</label>
+        <input type="text" id="entryTitle" name="entryTitle" required>
+        
+        <label for="entryImage">Image URL</label>
+        <input type="url" id="entryImage" name="entryImage" required>
+        <div class="img-preview" id="imgPreview"></div>
+        
+        <label for="entryText">Blog Text</label>
+        <textarea id="entryText" name="entryText" rows="5" required></textarea>
+        
+        <button type="submit">Add Entry</button>
+      </form>
+      <div id="entryCodeBlock" style="display:none;">
+        <h4>Copy this block to your <code>entries.js</code> to save permanently:</h4>
+        <pre id="entryCode"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="entries.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
